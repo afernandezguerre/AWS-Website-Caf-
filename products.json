@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Tarta de fresa", "price": 3.50, "image": "images/tarta-fresa.svg", "description": "Bizcocho esponjoso con nata y fresas frescas de temporada." },
+  { "id": 2, "name": "Tarta de chocolate", "price": 3.80, "image": "images/tarta-chocolate.svg", "description": "Intenso chocolate negro con cobertura de ganache." },
+  { "id": 3, "name": "Tarta de vainilla", "price": 3.20, "image": "images/tarta-vainilla.svg", "description": "Suave crema de vainilla natural sobre base de galleta." },
+  { "id": 4, "name": "Galleta", "price": 1.50, "image": "images/galleta.svg", "description": "Galleta casera con pepitas de chocolate, crujiente por fuera." },
+  { "id": 5, "name": "Croissant", "price": 1.80, "image": "images/croissant.svg", "description": "Croissant de mantequilla hecho cada mañana en nuestro horno." }
+]
